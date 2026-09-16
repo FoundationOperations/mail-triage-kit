@@ -1,0 +1,14 @@
+[
+  {
+    "name": "example-receipts",
+    "sender_domain": "example.net",
+    "subject_contains": "receipt",
+    "action": "record-receipt"
+  },
+  {
+    "name": "example-updates",
+    "sender_domain": "example.com",
+    "subject_contains": "update",
+    "action": "record-update"
+  }
+]

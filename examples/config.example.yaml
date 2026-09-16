@@ -1,0 +1,8 @@
+{
+  "ai": {
+    "provider": "anthropic",
+    "model": "replace-with-an-available-model-name",
+    "transmitted_fields": ["subject", "sender_domain"],
+    "allowed_actions": ["record-review", "ignore"]
+  }
+}

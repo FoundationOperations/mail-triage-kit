@@ -1,0 +1,14 @@
+[
+  {
+    "message_id": "demo-001@example.com",
+    "sender": "updates@example.com",
+    "subject": "Example account update",
+    "body": "This fictional account update is safe for a local demo."
+  },
+  {
+    "message_id": "demo-002@example.net",
+    "sender": "receipts@example.net",
+    "subject": "Example receipt ready",
+    "body": "This fictional receipt is available for review."
+  }
+]
