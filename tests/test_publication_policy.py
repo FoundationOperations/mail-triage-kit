@@ -77,7 +77,7 @@ def test_ci_is_hosted_read_only_pinned_and_secret_free() -> None:
     assert "persist-credentials: false" in workflow
     assert "secrets." not in workflow
     assert "pip==26.2.1" in workflow
-    assert "setuptools==84.0.0" in workflow
+    assert "setuptools==84.1.0" in workflow
     action_references = re.findall(r"uses:\s+[^@\s]+@([^\s]+)", workflow)
     assert action_references
     assert all(

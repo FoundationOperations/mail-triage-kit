@@ -34,6 +34,22 @@ mail-triage scan \
   --state-dir .mail-triage-state > plan.json
 ```
 
+## Walkthrough · Read a plan before applying it
+
+The included [rules](examples/rules.example.yaml) match an update and a
+receipt in the [fictional inbox](examples/messages.example.json). Inspect
+the summary without printing the message references:
+
+```console
+$ python -c 'import json; p = json.load(open("plan.json")); print(p["digest"]); print("Mutated:", p["mutated"])'
+{'action_counts': {'record-receipt': 1, 'record-update': 1}, 'total_actions': 2}
+Mutated: False
+```
+
+Each message contributes one proposed action. If the counts surprise you,
+inspect the matching rules in order and repeat the scan before confirming
+anything. The redirected plan is a local file. The mailbox is unchanged.
+
 The example YAML files intentionally use JSON syntax, which is valid YAML. This
 keeps the default installation dependency-free and the examples unambiguous.
 
