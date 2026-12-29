@@ -15,7 +15,7 @@ Contributions should preserve the fixture-first safety boundary:
 Run the local gates before proposing a change:
 
 ```console
-python -m pip install --upgrade 'pip==26.2.1' 'setuptools==84.0.0'
+python -m pip install --upgrade 'pip==26.2.1' 'setuptools==84.1.0'
 python -m pip install '.[dev,imap,ai-anthropic]'
 python -m pytest
 python -m build
